@@ -1,0 +1,16 @@
+# Immich data
+library/
+upload/
+thumbs/
+encoded/
+
+# Database
+db/
+postgres/
+
+# Env (contains secrets)
+.env
+
+# OS
+.DS_Store
+
